@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Modul Informatika – Ujian Sumatif Ganjil 2026/2027</title>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f7f8fa;--card:#fff;--ink:#16202e;--mut:#5b6677;--line:#dde2ea;--acc:#c8102e;--accbg:#fdecef;--ok:#1b7f4b;--okbg:#e5f5ec;--no:#b42318;--nobg:#fdeceb;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#10151d;--card:#1a212c;--ink:#e8ecf2;--mut:#98a3b5;--line:#2c3544;--acc:#ff5a73;--accbg:#34181e;--ok:#5fd394;--okbg:#14301f;--no:#ff8a80;--nobg:#381a18}}
+:root[data-theme="dark"]{--bg:#10151d;--card:#1a212c;--ink:#e8ecf2;--mut:#98a3b5;--line:#2c3544;--acc:#ff5a73;--accbg:#34181e;--ok:#5fd394;--okbg:#14301f;--no:#ff8a80;--nobg:#381a18}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 "Plus Jakarta Sans",system-ui,sans-serif}
+header{padding:28px 20px 8px;max-width:820px;margin:auto}
+h1{font-size:1.7rem;line-height:1.2;margin:0 0 6px;font-weight:800}
+header p{margin:0;color:var(--mut)}
+nav{position:sticky;top:env(safe-area-inset-top,0px);background:var(--bg);z-index:5;border-bottom:1px solid var(--line);margin-top:14px}
+nav div{max-width:820px;margin:auto;display:flex;gap:6px;overflow-x:auto;padding:10px 20px}
+nav button{flex:none;border:1px solid var(--line);background:var(--card);color:var(--ink);padding:8px 14px;border-radius:999px;font:inherit;font-size:.85rem;cursor:pointer}
+nav button[aria-current=true]{background:var(--acc);border-color:var(--acc);color:#fff}
+main{max-width:820px;margin:auto;padding:18px 20px 60px}
+h2{font-size:1.35rem;margin:6px 0 4px}
+.goal{color:var(--mut);margin:0 0 16px;font-size:.92rem}
+.mat{display:grid;gap:10px}
+.m{background:var(--card);border:1px solid var(--line);border-left:4px solid var(--acc);border-radius:6px;padding:12px 14px}
+.m b{display:block}
+.m span{color:var(--mut);font-size:.94rem}
+code{background:var(--accbg);color:var(--acc);padding:1px 6px;border-radius:4px;font-size:.88em;word-break:break-word}
+h3{margin:28px 0 10px;font-size:1.1rem}
+.th{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:6px 18px 14px}
+.th h4{margin:18px 0 4px;font-size:1rem;color:var(--acc)}
+.th p{margin:6px 0}.th ul,.th ol{margin:6px 0;padding-left:22px}.th li{margin:3px 0}
+.th svg{display:block;margin:12px auto 4px;width:100%;height:auto}.fc .s{fill:var(--card);stroke:var(--ink);stroke-width:1.6}.fc .dc{fill:var(--accbg)}.fc .a{stroke:var(--ink);stroke-width:1.6;fill:none}.fc text{fill:var(--ink);font-size:13px;text-anchor:middle;dominant-baseline:central}.fc .t{fill:var(--mut);font-size:12px}.fc .l{fill:var(--acc);font-size:12px;font-weight:700}.fc .b{font-weight:700}.cap{text-align:center;color:var(--mut);font-size:.85rem;margin:0 0 10px}.th pre{background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:10px 12px;overflow-x:auto;font-size:.85rem;line-height:1.5}
+.th table{border-collapse:collapse;width:100%;font-size:.88rem;display:block;overflow-x:auto}.th td,.th th{border:1px solid var(--line);padding:5px 9px;text-align:left}
+.q{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:16px;margin-bottom:14px}
+.q p{margin:0 0 10px;font-weight:600}
+.opt{display:block;width:100%;text-align:left;border:1px solid var(--line);background:var(--bg);color:var(--ink);padding:10px 12px;border-radius:8px;margin-bottom:8px;font:inherit;font-size:.95rem;cursor:pointer}
+.opt:hover:not(:disabled){border-color:var(--acc)}
+.opt:focus-visible,nav button:focus-visible,.btn:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+.opt.ok{background:var(--okbg);border-color:var(--ok)}
+.opt.no{background:var(--nobg);border-color:var(--no)}
+.fb{display:none;margin-top:6px;padding:10px 12px;border-radius:8px;font-size:.92rem;background:var(--accbg)}
+.fb.show{display:block}
+.bar{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:12px 16px}
+.btn{border:0;background:var(--acc);color:#fff;padding:9px 16px;border-radius:8px;font:inherit;font-weight:600;cursor:pointer}
+</style>
+</head>
+<body>
+<header>
+<h1>Modul Informatika</h1>
+<p>Ujian Sumatif Semester Ganjil 2026/2027 · SMK Telkom Sidoarjo</p>
+</header>
+<nav><div id="tabs" role="tablist"></div></nav>
+<main id="main"></main>
+<script>
+const T=[
+{n:"Flowchart & Logika Algoritma",g:"Menyusun dan menganalisis alur logika algoritma: percabangan, perulangan, validasi data.",
+m:[
+["Simbol dasar","Terminator (oval) = mulai/selesai; Proses (persegi panjang) = perhitungan/penugasan; Input/Output (jajar genjang) = baca/tampil data; Decision (belah ketupat) = pertanyaan Ya/Tidak."],
+["Percabangan","Decision punya dua jalur keluar (Ya/Tidak). Jalur yang diambil bergantung pada hasil kondisi. Urutan pengecekan sangat penting: kondisi yang lebih sempit harus dicek lebih dulu."],
+["Perulangan","Alur kembali ke langkah sebelumnya selama kondisi terpenuhi. Wajib ada perubahan variabel (increment) agar kondisi suatu saat salah."],
+["Infinite loop","Terjadi saat kondisi perulangan tidak pernah menjadi salah, misalnya counter tidak ditambah di dalam loop."],
+["Validasi data","Decision untuk memeriksa input (misal nilai 0–100). Jika tidak valid, alur kembali ke Input."],
+["Counter","Proses seperti <code>i = i + 1</code> yang diletakkan di dalam loop, setelah data diproses."]],
+q:[
+["Simbol flowchart untuk pengecekan data (misal nilai ≥ 75?) adalah…",["Terminator","Proses","Decision (belah ketupat)","Input/Output"],2,"Pengecekan kondisi Ya/Tidak memakai simbol decision."],
+["Sebuah loop <code>WHILE i &lt;= 5</code> tidak pernah berhenti karena…",["Nilai awal i = 1","Tidak ada proses i = i + 1 di dalam loop","Ada simbol output","Loop memakai decision"],1,"Tanpa increment, i tetap 1 sehingga kondisi selalu benar (infinite loop)."],
+["Pseudocode: <code>x=8; IF x&gt;10 THEN y=1 ELSE IF x&gt;5 THEN y=2 ELSE y=3</code>. Nilai y adalah…",["1","2","3","8"],1,"x&gt;10 salah, lalu x&gt;5 benar sehingga y = 2."],
+["Nilai ≥ 90 = A, ≥ 75 = B, selain itu C. Jika pengecekan ≥ 75 diletakkan lebih dulu, nilai 95 akan menjadi…",["A","B","C","Error"],1,"Nilai 95 memenuhi ≥ 75 lebih dulu sehingga dapat B. Cek kondisi yang paling ketat lebih dulu."],
+["Menambahkan validasi nilai 0–100 pada flowchart berarti menambah…",["Simbol decision setelah input, dengan jalur Tidak kembali ke input","Terminator kedua","Proses di akhir","Loop tanpa kondisi"],0,"Validasi = decision setelah input; data tidak valid diminta ulang."]]},
+{n:"Keamanan Siber",g:"Mengidentifikasi jenis ancaman siber beserta ciri dan dampaknya.",
+m:[
+["Zero-Day Exploit","Serangan yang memanfaatkan celah keamanan yang belum diketahui vendor, sehingga belum ada patch."],
+["Phishing","Pesan/situs palsu yang meniru pihak tepercaya untuk mencuri data (password, OTP). Dampak: pencurian akun dan kerugian finansial."],
+["Man-in-the-Middle (MitM)","Penyerang menyadap/mengubah komunikasi di tengah, sering lewat WiFi publik tanpa enkripsi."],
+["DDoS","Banjir permintaan dari banyak sumber ke satu server sampai layanan lumpuh (availability terganggu)."],
+["Social engineering & pretexting","Memanipulasi psikologis korban. Pretexting memakai skenario/identitas palsu (misal ‘petugas bank’) untuk meminta informasi."],
+["Supply chain attack","Menyisipkan malware lewat vendor/pembaruan resmi, sulit dideteksi karena berasal dari sumber tepercaya."]],
+q:[
+["Penyerang berpura-pura sebagai teknisi IT dan meminta password lewat telepon. Ini adalah…",["DDoS","Pretexting","Zero-day","Brute force"],1,"Pretexting memakai skenario palsu untuk mendapatkan informasi."],
+["Website sekolah tidak bisa diakses karena dibanjiri jutaan permintaan dari banyak perangkat. Serangan ini disebut…",["Phishing","MitM","DDoS","Ransomware"],2,"Banjir permintaan terdistribusi = DDoS."],
+["Siswa login di WiFi publik tanpa enkripsi lalu datanya disadap orang lain. Jenis serangannya…",["Man-in-the-Middle","Zero-day","DDoS","Pretexting"],0,"Penyadapan di jalur komunikasi = MitM."],
+["Mengapa supply chain attack sulit dideteksi?",["Malware sangat besar","Berasal dari pembaruan/vendor yang dipercaya","Hanya menyerang offline","Selalu memakai DDoS"],1,"Pembaruan terlihat sah sehingga lolos dari kecurigaan."],
+["Celah yang belum diketahui vendor dan belum ada patch-nya disebut…",["Zero-day","Phishing","Spam","Backdoor lama"],0,"Vendor punya ‘nol hari’ untuk memperbaikinya sebelum dieksploitasi."]]},
+{n:"Spreadsheet",g:"Fungsi IF, IFERROR, SUMIF/SUMIFS, COUNTIF, dan conditional formatting.",
+m:[
+["IF & IF bertingkat","<code>=IF(A2&gt;=90,\"A\",IF(A2&gt;=75,\"B\",\"C\"))</code>. Urutan kondisi penting. Sel kosong dianggap 0, sehingga bisa menghasilkan nilai tak terduga; validasi dengan <code>IF(A2=\"\",\"\",...)</code>."],
+["IFERROR","<code>=IFERROR(B2/C2,0)</code> menampilkan nilai pengganti bila rumus error (misal #DIV/0!)."],
+["SUMIF & COUNTIF","<code>=SUMIF(A:A,\"Laptop\",C:C)</code> menjumlah C untuk baris dengan A = Laptop. <code>=COUNTIF(A:A,\"Laptop\")</code> menghitung jumlah barisnya."],
+["SUMIFS","Beberapa kriteria sekaligus: <code>=SUMIFS(D:D,A:A,\"Laptop\",B:B,\"Jan\")</code>. Rentang jumlah ditulis lebih dulu."],
+["Referensi absolut","<code>$A$1</code> tidak berubah saat rumus disalin. Pakai F4 untuk mengunci sel."],
+["COUNTIF dengan rata-rata","<code>=COUNTIF(B2:B20,\"&gt;\"&amp;AVERAGE(B2:B20))</code> menghitung nilai di atas rata-rata."],
+["Conditional formatting","Mewarnai sel otomatis berdasarkan aturan, misal nilai &lt; 75 diberi warna merah."]],
+q:[
+["Rumus untuk menjumlah penjualan (kolom C) hanya untuk kategori ‘Laptop’ (kolom A):",["=COUNTIF(A:A,\"Laptop\")","=SUMIF(A:A,\"Laptop\",C:C)","=SUM(\"Laptop\")","=IF(A:A,\"Laptop\",C:C)"],1,"SUMIF(rentang kriteria, kriteria, rentang jumlah)."],
+["Fungsi untuk menghindari tampilan #DIV/0! adalah…",["IFERROR","COUNTIF","SUMIFS","ROUND"],0,"IFERROR menggantikan error dengan nilai yang ditentukan."],
+["Agar sel B1 tidak bergeser saat rumus disalin ke bawah, tulis…",["B1","$B1 saja","B$1 saja","$B$1"],3,"$B$1 mengunci kolom dan baris."],
+["Untuk menjumlah penjualan Laptop pada bulan Jan dengan dua kriteria, gunakan…",["SUMIF","SUMIFS","COUNTIF","IFERROR"],1,"Dua kriteria atau lebih = SUMIFS."],
+["Nilai di bawah 75 ingin ditandai merah otomatis. Fitur yang tepat…",["Filter","Conditional formatting","Data validation","Sort"],1,"Conditional formatting mewarnai sel berdasarkan aturan."],
+["Menghitung berapa nilai di atas rata-rata pada B2:B20:",["=COUNTIF(B2:B20,\">\"&AVERAGE(B2:B20))","=SUMIF(B2:B20,AVERAGE)","=AVERAGE(B2:B20)>0","=COUNT(B2:B20)"],0,"Kriteria dibangun dengan menggabungkan operator &gt; dan AVERAGE."]]},
+{n:"Mesin Pencari & FYP",g:"Cara kerja mesin pencari dan algoritma media sosial.",
+m:[
+["Relevansi pencarian","Mesin pencari menilai kecocokan kata kunci, kualitas konten, otoritas situs (backlink), kecepatan, dan kenyamanan di ponsel."],
+["Memperbaiki relevansi","Gunakan kata kunci spesifik, tanda kutip untuk frasa tepat, atau operator seperti <code>site:</code>."],
+["Penyebab peringkat turun","Konten usang/duplikat, loading lambat, tidak ramah mobile, kehilangan backlink, atau kata kunci berlebihan."],
+["Faktor FYP","Watch time, penyelesaian tontonan, like/komentar/share, relevansi minat pengguna, dan interaksi awal."],
+["Strategi tampil di FYP","Hook kuat di 3 detik pertama, durasi pas, topik sesuai audiens, dan mendorong interaksi."],
+["Penyebab tidak masuk FYP","Penonton cepat berhenti menonton, kualitas video rendah, atau melanggar pedoman komunitas."]],
+q:[
+["Faktor utama yang menentukan sebuah video masuk FYP adalah…",["Jumlah hashtag saja","Watch time dan interaksi penonton","Umur akun","Ukuran file"],1,"Algoritma membaca perilaku penonton seperti durasi tonton dan interaksi."],
+["Video sering ditonton hanya 2 detik lalu di-skip. Kemungkinan akibatnya…",["Naik ke FYP","Jarang masuk FYP","Otomatis viral","Tidak berpengaruh"],1,"Watch time rendah menandakan konten kurang menarik."],
+["Situs turun peringkat setelah loading menjadi sangat lambat. Penyebab teknis yang paling mungkin…",["Warna situs","Faktor kecepatan halaman memengaruhi peringkat","Jumlah huruf","Nama domain"],1,"Kecepatan halaman termasuk sinyal peringkat."],
+["Hasil pencarian kurang relevan. Strategi paling tepat:",["Memakai kata kunci lebih spesifik","Mengetik satu kata umum","Mematikan internet","Mengganti browser saja"],0,"Kata kunci spesifik mempersempit hasil."],
+["Agar penonton bertahan hingga akhir video, kreator sebaiknya…",["Memberi hook kuat di awal","Membuat intro 30 detik","Menghapus audio","Menambah iklan di awal"],0,"Hook di awal menahan penonton."]]},
+{n:"Literasi Digital",g:"Verifikasi kebenaran informasi.",
+m:[
+["Cross-check sumber","Bandingkan informasi dengan minimal dua sumber tepercaya sebelum percaya atau membagikan."],
+["Reverse image search","Mencari asal-usul gambar (Google Lens/TinEye) untuk mengecek apakah foto dipakai di konteks lain."],
+["Disinformasi","Informasi salah yang sengaja disebarkan untuk menipu. Misinformasi: salah tapi disebar tanpa niat menipu."],
+["Headline-only literacy","Hanya membaca judul tanpa isi, sehingga mudah salah paham. Baca isi lengkap sebelum menyimpulkan."],
+["Ciri hoaks","Judul provokatif, tanpa sumber jelas, memancing emosi, dan meminta untuk disebarkan."]],
+q:[
+["Membandingkan sebuah berita dengan beberapa sumber tepercaya disebut…",["Cross-check sumber","Clickbait","Phishing","Caching"],0,"Cross-check = memeriksa silang sumber."],
+["Untuk mengetahui apakah foto viral pernah dipakai di peristiwa lain, gunakan…",["Reverse image search","Spell checker","Antivirus","Compress image"],0,"Reverse image search melacak asal gambar."],
+["Informasi salah yang sengaja disebar untuk menipu adalah…",["Misinformasi","Disinformasi","Opini","Fakta"],1,"Unsur kesengajaan = disinformasi."],
+["Membagikan berita hanya berdasarkan judul tanpa membaca isi disebut…",["Headline-only literacy","Fact-checking","Verifikasi","Kurasi"],0,"Ini kebiasaan yang rawan menyebarkan hoaks."]]}
+];
+const TH=[
+`<h4>1. Pengertian algoritma dan flowchart</h4><p>Algoritma adalah urutan langkah logis untuk menyelesaikan masalah. Flowchart (diagram alir) adalah cara menggambarkan algoritma dengan simbol dan panah, supaya alurnya mudah dibaca dan diperiksa sebelum ditulis menjadi program.</p><h4>2. Simbol flowchart</h4><table><tr><th>Simbol</th><th>Fungsi</th></tr><tr><td>Oval (terminator)</td><td>Awal dan akhir program</td></tr><tr><td>Jajar genjang</td><td>Input dan output data</td></tr><tr><td>Persegi panjang</td><td>Proses: perhitungan atau penugasan nilai</td></tr><tr><td>Belah ketupat</td><td>Decision: pertanyaan dengan jawaban Ya/Tidak</td></tr><tr><td>Panah</td><td>Arah alur</td></tr></table><svg class='fc' viewBox='0 0 640 125' style='max-width:640px' role='img' aria-label='Simbol dasar flowchart'><defs><marker id='m1' viewBox='0 0 10 10' refX='9' refY='5' markerWidth='7' markerHeight='7' orient='auto'><path d='M0,0L10,5L0,10z' style='fill:var(--ink)'/></marker></defs><rect class='s' x='14' y='20' width='100' height='44' rx='22'/><text x='64' y='42'>Mulai</text><polygon class='s' points='142,64 160,20 242,20 224,64'/><text x='192' y='42'>Data</text><rect class='s' x='270' y='20' width='100' height='44'/><text x='320' y='42'>Proses</text><polygon class='s dc' points='448,16 508,42 448,68 388,42'/><text x='448' y='42'>Kondisi?</text><path class='a' d='M546,42H606' marker-end='url(#m1)'/><text class='b' x='64' y='88'>Terminator</text><text class='t' x='64' y='108'>awal &amp; akhir</text><text class='b' x='192' y='88'>Input/Output</text><text class='t' x='192' y='108'>baca &amp; tampil data</text><text class='b' x='320' y='88'>Proses</text><text class='t' x='320' y='108'>hitung &amp; isi nilai</text><text class='b' x='448' y='88'>Decision</text><text class='t' x='448' y='108'>pertanyaan Ya/Tidak</text><text class='b' x='576' y='88'>Panah</text><text class='t' x='576' y='108'>arah alur</text></svg><p class='cap'>Gambar 1. Simbol dasar flowchart</p><h4>3. Percabangan (selection)</h4><p>Percabangan memilih jalur berdasarkan kondisi. Setiap decision harus punya dua keluaran, Ya dan Tidak. Untuk banyak kondisi, gunakan percabangan bertingkat dan cek kondisi paling ketat lebih dulu.</p><pre>INPUT nilai
+IF nilai &gt;= 90 THEN grade = "A"
+ELSE IF nilai &gt;= 75 THEN grade = "B"
+ELSE grade = "C"
+OUTPUT grade</pre><p>Jika urutannya dibalik (≥ 75 dicek dulu), nilai 95 salah menjadi B. Inilah kesalahan logika akibat urutan pengecekan.</p><svg class='fc' viewBox='0 0 480 520' style='max-width:480px' role='img' aria-label='Flowchart percabangan penentuan grade'><defs><marker id='m2' viewBox='0 0 10 10' refX='9' refY='5' markerWidth='7' markerHeight='7' orient='auto'><path d='M0,0L10,5L0,10z' style='fill:var(--ink)'/></marker></defs><rect class='s' x='95' y='10' width='110' height='34' rx='17'/><text x='150' y='27'>Mulai</text><path class='a' d='M150,44V64' marker-end='url(#m2)'/><polygon class='s' points='80,100 98,64 220,64 202,100'/><text x='150' y='82'>Input nilai</text><path class='a' d='M150,100V124' marker-end='url(#m2)'/><polygon class='s dc' points='150,124 225,160 150,196 75,160'/><text x='150' y='160'>nilai ≥ 90?</text><path class='a' d='M225,160H300' marker-end='url(#m2)'/><text class='l' x='262' y='150'>Ya</text><rect class='s' x='300' y='142' width='110' height='36'/><text x='355' y='160'>grade = A</text><path class='a' d='M150,196V220' marker-end='url(#m2)'/><text class='l' x='172' y='210'>Tidak</text><polygon class='s dc' points='150,220 225,256 150,292 75,256'/><text x='150' y='256'>nilai ≥ 75?</text><path class='a' d='M225,256H300' marker-end='url(#m2)'/><text class='l' x='262' y='246'>Ya</text><rect class='s' x='300' y='238' width='110' height='36'/><text x='355' y='256'>grade = B</text><path class='a' d='M150,292V330' marker-end='url(#m2)'/><text class='l' x='172' y='312'>Tidak</text><rect class='s' x='95' y='330' width='110' height='36'/><text x='150' y='348'>grade = C</text><path class='a' d='M150,366V410' marker-end='url(#m2)'/><path class='a' d='M410,160H440V428H214' marker-end='url(#m2)'/><path class='a' d='M410,256H440'/><polygon class='s' points='80,446 98,410 220,410 202,446'/><text x='150' y='428'>Output grade</text><path class='a' d='M150,446V470' marker-end='url(#m2)'/><rect class='s' x='95' y='470' width='110' height='34' rx='17'/><text x='150' y='487'>Selesai</text></svg><p class='cap'>Gambar 2. Flowchart percabangan bertingkat (grade A/B/C)</p><h4>4. Perulangan (looping)</h4><p>Perulangan mengulang langkah selama kondisi benar. Tiga bagian penting: <b>inisialisasi</b> (nilai awal), <b>kondisi</b> (kapan berhenti), dan <b>perubahan nilai</b> (increment).</p><pre>i = 1
+WHILE i &lt;= 5
+   OUTPUT i
+   i = i + 1
+END WHILE</pre><p><b>Infinite loop</b> terjadi bila kondisi tidak pernah menjadi salah, misalnya <code>i = i + 1</code> lupa ditulis atau diletakkan di luar loop.</p><svg class='fc' viewBox='0 0 440 310' style='max-width:440px' role='img' aria-label='Flowchart perulangan menampilkan 1 sampai 5'><defs><marker id='m3' viewBox='0 0 10 10' refX='9' refY='5' markerWidth='7' markerHeight='7' orient='auto'><path d='M0,0L10,5L0,10z' style='fill:var(--ink)'/></marker></defs><rect class='s' x='95' y='10' width='110' height='34' rx='17'/><text x='150' y='27'>Mulai</text><path class='a' d='M150,44V64' marker-end='url(#m3)'/><rect class='s' x='95' y='64' width='110' height='36'/><text x='150' y='82'>i = 1</text><path class='a' d='M150,100V124' marker-end='url(#m3)'/><polygon class='s dc' points='150,124 225,160 150,196 75,160'/><text x='150' y='160'>i ≤ 5?</text><path class='a' d='M225,160H288' marker-end='url(#m3)'/><text class='l' x='258' y='150'>Ya</text><polygon class='s' points='288,178 304,142 396,142 412,178'/><text x='350' y='160'>Output i</text><path class='a' d='M350,178V208' marker-end='url(#m3)'/><rect class='s' x='295' y='208' width='110' height='36'/><text x='350' y='226'>i = i + 1</text><path class='a' d='M350,244V290H40V160H75' marker-end='url(#m3)'/><path class='a' d='M150,196V236' marker-end='url(#m3)'/><text class='l' x='172' y='216'>Tidak</text><rect class='s' x='95' y='236' width='110' height='34' rx='17'/><text x='150' y='253'>Selesai</text></svg><p class='cap'>Gambar 3. Flowchart perulangan: garis kembali ke decision membentuk loop</p><h4>5. Validasi data dan counter</h4><p>Validasi memeriksa input sebelum diproses. Contoh nilai harus 0 sampai 100: setelah input ada decision <code>nilai &gt;= 0 DAN nilai &lt;= 100?</code>. Jika Tidak, alur kembali ke input. Counter adalah variabel penghitung (misalnya jumlah siswa lulus) yang ditambah <code>jumlah = jumlah + 1</code> hanya pada jalur kondisi yang sesuai.</p><svg class='fc' viewBox='0 0 330 340' style='max-width:330px' role='img' aria-label='Flowchart validasi data dan counter'><defs><marker id='m4' viewBox='0 0 10 10' refX='9' refY='5' markerWidth='7' markerHeight='7' orient='auto'><path d='M0,0L10,5L0,10z' style='fill:var(--ink)'/></marker></defs><rect class='s' x='95' y='10' width='110' height='34' rx='17'/><text x='150' y='27'>Mulai</text><path class='a' d='M150,44V64' marker-end='url(#m4)'/><polygon class='s' points='80,100 98,64 220,64 202,100'/><text x='150' y='82'>Input nilai</text><path class='a' d='M150,100V124' marker-end='url(#m4)'/><polygon class='s dc' points='150,124 240,164 150,204 60,164'/><text x='150' y='164'>0 ≤ nilai ≤ 100?</text><path class='a' d='M60,164H20V82H91' marker-end='url(#m4)'/><text class='l' x='38' y='154'>Tidak</text><path class='a' d='M150,204V232' marker-end='url(#m4)'/><text class='l' x='166' y='220'>Ya</text><rect class='s' x='85' y='232' width='130' height='36'/><text x='150' y='250'>lulus = lulus + 1</text><path class='a' d='M150,268V292' marker-end='url(#m4)'/><rect class='s' x='95' y='292' width='110' height='34' rx='17'/><text x='150' y='309'>Selesai</text></svg><p class='cap'>Gambar 4. Validasi input (jalur Tidak kembali ke Input) dan counter di jalur Ya</p><h4>6. Cara menelusuri (trace) flowchart</h4><ol><li>Tulis nilai awal setiap variabel.</li><li>Ikuti panah satu per satu.</li><li>Catat perubahan variabel di tabel.</li><li>Berhenti di terminator akhir dan baca outputnya.</li></ol>`,
+`<h4>1. Konsep dasar: CIA Triad</h4><p>Keamanan siber menjaga tiga hal: <b>Confidentiality</b> (kerahasiaan data), <b>Integrity</b> (data tidak diubah pihak tak berwenang), dan <b>Availability</b> (layanan selalu tersedia). Setiap serangan biasanya menyasar salah satunya.</p><h4>2. Phishing</h4><p>Penipuan lewat pesan, email, atau situs palsu yang meniru pihak tepercaya. Ciri: alamat pengirim/URL janggal, nada mendesak, meminta password atau OTP, dan ada tautan mencurigakan. Dampak: akun diambil alih, uang hilang, data pribadi bocor. Pencegahan: periksa URL, jangan klik tautan sembarangan, aktifkan verifikasi dua langkah.</p><h4>3. Social engineering dan pretexting</h4><p>Social engineering menipu manusia, bukan sistem. Pretexting adalah salah satu bentuknya: pelaku membuat skenario palsu (menyamar sebagai petugas bank, guru, atau teknisi) agar korban memberikan informasi. Pertahanan terbaik adalah memverifikasi identitas lewat saluran resmi.</p><h4>4. Man-in-the-Middle (MitM)</h4><p>Pelaku menyusup di antara dua pihak yang berkomunikasi untuk menyadap atau mengubah data. Paling mudah terjadi di WiFi publik tanpa enkripsi, atau pada situs yang tidak memakai HTTPS. Pencegahan: gunakan HTTPS, hindari login di WiFi publik, atau pakai VPN.</p><h4>5. DDoS</h4><p>Distributed Denial of Service membanjiri server dengan permintaan dari banyak perangkat (sering botnet) hingga layanan tidak bisa diakses. Sasaran utamanya adalah aspek availability.</p><h4>6. Zero-Day Exploit</h4><p>Eksploitasi celah keamanan yang belum diketahui vendor, sehingga belum ada patch. Disebut zero-day karena vendor punya nol hari untuk memperbaikinya sebelum diserang. Pertahanan: pembaruan rutin, pemantauan perilaku aneh, dan prinsip hak akses minimum.</p><h4>7. Supply chain attack</h4><p>Penyerang menyisipkan malware lewat pihak ketiga yang dipercaya, seperti pustaka, vendor, atau pembaruan resmi. Sulit dideteksi karena paket berasal dari sumber sah dan sudah dipasang pengguna sendiri. Jika celah yang dipakai juga belum diketahui vendor, serangan ini sekaligus zero-day exploit.</p>`,
+`<h4>1. Fungsi IF dan IF bertingkat</h4><p>Format: <code>=IF(kondisi, nilai_jika_benar, nilai_jika_salah)</code>. Untuk banyak kategori, IF disarang (nested):</p><pre>=IF(A2="","",IF(A2&gt;=90,"A",IF(A2&gt;=75,"B","C")))</pre><p>Sel kosong dianggap bernilai 0 oleh perbandingan angka, sehingga bisa langsung masuk ke kategori terendah. Tambahkan pengecekan <code>A2=""</code> di awal agar hasilnya kosong. Urutan kondisi juga harus dari yang paling ketat.</p><h4>2. IFERROR</h4><p><code>=IFERROR(rumus, nilai_jika_error)</code> mengganti pesan error seperti #DIV/0! atau #N/A. Contoh: <code>=IFERROR(B2/C2,0)</code>.</p><h4>3. SUMIF dan COUNTIF</h4><p><code>=SUMIF(rentang_kriteria, kriteria, rentang_jumlah)</code> menjumlah angka yang barisnya memenuhi kriteria. <code>=COUNTIF(rentang, kriteria)</code> menghitung banyaknya sel yang memenuhi kriteria.</p><p>Contoh: <code>=SUMIF(A2:A50,"Laptop",C2:C50)</code> dan <code>=COUNTIF(A2:A50,"Laptop")</code>. Operator boleh dipakai: <code>"&gt;=75"</code>, <code>"&lt;&gt;0"</code>.</p><h4>4. SUMIFS (banyak kriteria)</h4><p><code>=SUMIFS(rentang_jumlah, rentang_kriteria1, kriteria1, rentang_kriteria2, kriteria2)</code>. Perhatikan: rentang jumlah ditulis <b>lebih dulu</b>, berbeda dengan SUMIF. Semua kriteria harus terpenuhi sekaligus.</p><h4>5. Referensi relatif dan absolut</h4><p>Saat rumus disalin, referensi biasa (A1) ikut bergeser. Tanda <code>$</code> mengunci: <code>$A$1</code> (baris dan kolom terkunci), <code>A$1</code> (baris terkunci), <code>$A1</code> (kolom terkunci). Tekan F4 untuk berganti jenis. Cocok untuk sel tarif, batas nilai, atau KKM.</p><h4>6. COUNTIF dengan rata-rata</h4><p>Gabungkan operator dan fungsi dengan <code>&amp;</code>: <code>=COUNTIF(B2:B20,"&gt;"&amp;AVERAGE(B2:B20))</code> menghitung jumlah nilai di atas rata-rata.</p><h4>7. Conditional formatting</h4><p>Memberi warna atau gaya sel otomatis berdasarkan aturan. Langkah: blok data, buka Format, lalu Conditional formatting, pilih aturan (misal Less than 75), dan tentukan warna. Warna berubah sendiri saat nilai berubah.</p><h4>8. Membaca tren data penjualan</h4><p>Pertumbuhan = (nilai baru - nilai lama) / nilai lama × 100%. Nilai positif berarti naik, negatif berarti turun. Bandingkan antarperiode untuk melihat tren, dan gunakan SUMIFS untuk memisahkan per produk atau bulan.</p>`,
+`<h4>1. Cara kerja mesin pencari</h4><ol><li><b>Crawling</b>: bot menjelajahi halaman web lewat tautan.</li><li><b>Indexing</b>: isi halaman disimpan dalam basis data besar.</li><li><b>Ranking</b>: saat ada pencarian, algoritma mengurutkan halaman berdasarkan relevansi dan kualitas.</li></ol><h4>2. Faktor relevansi dan peringkat</h4><ul><li>Kecocokan kata kunci dengan isi halaman dan judul.</li><li>Kualitas dan kebaruan konten.</li><li>Otoritas situs, termasuk jumlah dan mutu backlink.</li><li>Kecepatan loading dan kenyamanan di ponsel (mobile-friendly).</li><li>Keamanan (HTTPS) dan pengalaman pengguna.</li></ul><h4>3. Penyebab peringkat turun</h4><p>Konten usang atau duplikat, halaman lambat, tidak ramah ponsel, backlink hilang, pengisian kata kunci berlebihan (keyword stuffing), atau pembaruan algoritma. Penyelesaiannya dengan memperbarui konten, mempercepat halaman, dan membangun tautan berkualitas.</p><h4>4. Memperbaiki hasil pencarian</h4><p>Gunakan kata kunci spesifik, tanda kutip untuk frasa tepat (<code>"flowchart percabangan"</code>), tanda minus untuk mengecualikan kata, dan <code>site:</code> untuk membatasi situs tertentu.</p><h4>5. Algoritma media sosial dan FYP</h4><p>FYP (For You Page) adalah rekomendasi yang disusun algoritma berdasarkan perilaku pengguna. Sinyal yang dinilai: <b>watch time</b> dan persentase video ditonton sampai habis, like, komentar, share, simpan, serta kecocokan dengan minat penonton (riwayat tontonan). Video biasanya diuji dulu ke kelompok kecil; bila responsnya baik, jangkauannya diperluas.</p><h4>6. Strategi dan penyebab gagal FYP</h4><p>Strategi: hook kuat di 3 detik pertama, durasi pas, topik jelas untuk audiens tertentu, kualitas gambar dan suara baik, serta ajakan berinteraksi. Video sulit masuk FYP bila penonton cepat meninggalkan video, kualitas rendah, topik tidak konsisten, atau melanggar pedoman komunitas.</p>`,
+`<h4>1. Mengapa verifikasi penting</h4><p>Informasi menyebar sangat cepat di media sosial, termasuk yang salah. Literasi digital berarti mampu menemukan, menilai, dan menggunakan informasi secara bertanggung jawab.</p><h4>2. Misinformasi vs disinformasi</h4><p><b>Misinformasi</b>: informasi salah yang disebarkan tanpa niat menipu. <b>Disinformasi</b>: informasi salah yang sengaja dibuat atau disebar untuk menipu atau memengaruhi. Keduanya bisa disebut hoaks.</p><h4>3. Ciri-ciri hoaks</h4><ul><li>Judul provokatif dan memancing emosi.</li><li>Tidak ada sumber, penulis, atau tanggal yang jelas.</li><li>Ada ajakan "sebarkan segera".</li><li>Foto atau video dipakai di luar konteks.</li></ul><h4>4. Langkah verifikasi</h4><ol><li><b>Baca isi</b>, jangan hanya judul. Kebiasaan hanya membaca judul disebut <i>headline-only literacy</i> dan mudah menyesatkan.</li><li><b>Cross-check sumber</b>: bandingkan minimal dua media tepercaya.</li><li><b>Cek penulis dan tanggal</b>: apakah masih relevan?</li><li><b>Reverse image search</b> (Google Lens, TinEye) untuk melacak asal foto.</li><li><b>Cek situs pemeriksa fakta</b> seperti cekfakta.com atau turnbackhoax.id.</li></ol><h4>5. Etika bermedia</h4><p>Berpikir sebelum membagikan: jika belum yakin benar, jangan sebarkan. Melaporkan konten hoaks membantu memutus penyebarannya.</p>`
+];
+const tabs=document.getElementById('tabs'),main=document.getElementById('main');
+let cur=0;
+function show(i){
+cur=i;
+[...tabs.children].forEach((b,k)=>b.setAttribute('aria-current',k===i));
+const t=T[i];let score=0,done=0;
+main.innerHTML=`<h2>${t.n}</h2><p class="goal">${t.g}</p><h3>Penjelasan materi</h3><div class="th">${TH[i]}</div><h3>Ringkasan istilah</h3><div class="mat">${t.m.map(x=>`<div class="m"><b>${x[0]}</b><span>${x[1]}</span></div>`).join('')}</div><h3>Latihan soal</h3><div id="qs"></div><div class="bar"><span id="sc">Skor: 0 / ${t.q.length}</span><button class="btn" id="rs">Ulangi latihan</button></div>`;
+const qs=document.getElementById('qs');
+t.q.forEach((q,qi)=>{
+const d=document.createElement('div');d.className='q';
+d.innerHTML=`<p>${qi+1}. ${q[0]}</p>`;
+const fb=document.createElement('div');fb.className='fb';
+const btns=q[1].map((o,oi)=>{
+const b=document.createElement('button');b.className='opt';b.textContent=o;
+b.onclick=()=>{btns.forEach(x=>x.disabled=true);
+btns[q[2]].classList.add('ok');
+const right=oi===q[2];
+if(!right)b.classList.add('no');else score++;
+done++;fb.innerHTML=(right?'Benar. ':'Belum tepat. ')+q[3];fb.classList.add('show');
+document.getElementById('sc').textContent=`Skor: ${score} / ${t.q.length}`+(done===t.q.length?' · Selesai':'');};
+d.appendChild(b);return b;});
+d.appendChild(fb);qs.appendChild(d);});
+document.getElementById('rs').onclick=()=>show(cur);
+window.scrollTo(0,0);
+}
+T.forEach((t,i)=>{const b=document.createElement('button');b.textContent=`${i+1}. ${t.n}`;b.onclick=()=>show(i);tabs.appendChild(b);});
+show(0);
+</script>
+</body>
+</html>
